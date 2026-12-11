@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: vindox
+    runtime: python
+    plan: free
+    buildCommand: echo "Brak zależności — czysty Python stdlib"
+    startCommand: python3 app.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12"
